@@ -1,0 +1,14 @@
+/* KRÉYOL — jetons de marque pour le web */
+:root{
+  --bordeaux:#481D25;
+  --ivoire:#E9E0D1;
+  --champagne:#C6A477;
+  --charbon:#292724;
+  --titre:"Cormorant Garamond",Georgia,serif;
+  --texte:"Manrope",system-ui,sans-serif;
+  --e1:8px;
+  --e2:16px;
+  --e3:32px;
+  --e4:64px;
+  --e5:128px
+}

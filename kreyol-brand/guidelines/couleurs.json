@@ -1,0 +1,48 @@
+{
+  "hex": {
+    "bordeaux": "#481D25",
+    "ivoire": "#E9E0D1",
+    "champagne": "#C6A477",
+    "charbon": "#292724",
+    "noir": "#000000",
+    "blanc": "#FFFFFF"
+  },
+  "cmjn_fogra39": {
+    "bordeaux": [
+      41,
+      89,
+      53,
+      72
+    ],
+    "ivoire": [
+      11,
+      11,
+      20,
+      0
+    ],
+    "champagne": [
+      23,
+      34,
+      56,
+      6
+    ],
+    "charbon": [
+      71,
+      66,
+      66,
+      74
+    ],
+    "noir": [
+      0,
+      0,
+      0,
+      100
+    ],
+    "blanc": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

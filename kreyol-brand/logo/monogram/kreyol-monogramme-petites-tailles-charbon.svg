@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 1000" role="img" aria-label="KRÉYOL">
+  <title>KRÉYOL</title>
+  <desc>Couleur : charbon #292724</desc>
+  <g id="logo" fill="#292724">
+    <g id="monogramme">
+      <path id="monogramme-petites-tailles" d="M142 0L234 0C234 390 346 545 692 1000L560 1000C254 545 142 390 142 0ZM0 0L92 0L92 1000L0 1000ZM372.01 452.14C356.06 417.72 342.54 383.56 331.25 348.73C390.9 250.36 466.37 139.22 560 0L692 0C547.47 190.06 443.77 327.77 372.01 452.14ZM142 1000C142 817.33 166.57 686.21 224.14 551.67C241.29 583.74 260.3 616.72 281.25 651.27C247.96 753.92 234 862.31 234 1000Z"/>
+    </g>
+  </g>
+</svg>

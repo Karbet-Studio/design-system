@@ -1,0 +1,185 @@
+/* KRÉYOL — jetons de marque et jetons sémantiques.
+   1. Les quatre couleurs viennent de kreyol-brand/guidelines/couleurs.json.
+   2. Les tons dérivés sont marqués « dérivé » : ils prolongent la palette pour l'écran.
+   3. Chaque surface redéfinit les mêmes jetons shadcn. Les composants n'ont donc
+      besoin d'aucune variante « dark: » et restent justes une fois imbriqués. */
+
+:root {
+  /* Palette de marque */
+  --bordeaux: #481d25;
+  --ivoire: #e9e0d1;
+  --champagne: #c6a477;
+  --charbon: #292724;
+
+  /* Tons dérivés */
+  --papier: #f4ede1; /* fond des pages du guide */
+  --sable: #dcd0ba; /* frise ton sur ton sur ivoire */
+  --bordeaux-fil: #54252e; /* fils ton sur ton sur bordeaux */
+  --bordeaux-clair: #63303a; /* survol */
+  --charbon-fil: #35322e; /* fils ton sur ton sur charbon */
+  --champagne-encre: #735527; /* rubriques sur fond clair, le champagne y étant interdit */
+
+  /* Polices : fichiers de marque d'abord, version Fontsource ensuite (registre) */
+  --titre: "Cormorant Garamond", "Cormorant Garamond Variable", Georgia, serif;
+  --texte: "Manrope", "Manrope Variable", system-ui, sans-serif;
+
+  /* Espacements de marque */
+  --e1: 8px;
+  --e2: 16px;
+  --e3: 32px;
+  --e4: 64px;
+  --e5: 128px;
+
+  /* Coupe à plat, comme les terminaisons du monogramme */
+  --radius: 0px;
+}
+
+/* Surface ivoire — par défaut */
+:root,
+[data-surface="papier"],
+[data-surface="ivoire"] {
+  color-scheme: light;
+  --background: var(--papier);
+  --foreground: var(--charbon);
+  --card: #fbf7ef;
+  --card-foreground: var(--charbon);
+  --popover: #fbf7ef;
+  --popover-foreground: var(--charbon);
+  --primary: var(--bordeaux);
+  --primary-hover: var(--bordeaux-clair);
+  --primary-foreground: var(--ivoire);
+  --secondary: #e0d5c2;
+  --secondary-foreground: var(--charbon);
+  --muted: var(--ivoire);
+  --muted-foreground: #5b5045;
+  --accent: var(--ivoire);
+  --accent-foreground: var(--bordeaux);
+  --heading: var(--bordeaux);
+  --rubrique: var(--champagne-encre);
+  --logo-accent: var(--bordeaux); /* le champagne n'existe pas sur fond clair */
+  --fil: var(--sable);
+  --border: #d3c5ae;
+  --input: #857766;
+  --ring: var(--bordeaux);
+  --destructive: #a32a1c;
+  --destructive-foreground: #fbf7ef;
+  --success: #3f5a35;
+  --warning: #7d4e0b;
+  --info: #35506a;
+  /* Séries validées : bande de clarté, chroma, daltonisme, contraste */
+  --chart-1: #924353;
+  --chart-2: #5592d2;
+  --chart-3: #815000;
+  --chart-4: #6ba65f;
+  --chart-5: #864024;
+  --sidebar: var(--ivoire);
+  --sidebar-foreground: var(--charbon);
+  --sidebar-primary: var(--bordeaux);
+  --sidebar-primary-foreground: var(--ivoire);
+  --sidebar-accent: #dcd0ba;
+  --sidebar-accent-foreground: var(--bordeaux);
+  --sidebar-border: #d3c5ae;
+  --sidebar-ring: var(--bordeaux);
+}
+
+[data-surface="ivoire"] {
+  --background: var(--ivoire);
+  --muted: #dfd4c1;
+  --muted-foreground: #554a40;
+  --accent: #dfd4c1;
+  --secondary: #d8cbb5;
+  --border: #c9b99f;
+  --input: #7a6d5d;
+  --rubrique: #6b4e22;
+}
+
+/* Surface charbon — thème sombre */
+.dark,
+[data-surface="charbon"] {
+  color-scheme: dark;
+  --background: var(--charbon);
+  --foreground: var(--ivoire);
+  --card: #312e2b;
+  --card-foreground: var(--ivoire);
+  --popover: #312e2b;
+  --popover-foreground: var(--ivoire);
+  --primary: var(--ivoire);
+  --primary-hover: #fbf7ef;
+  --primary-foreground: var(--charbon);
+  --secondary: #403c37;
+  --secondary-foreground: var(--ivoire);
+  --muted: #3a3632;
+  --muted-foreground: #b9ae9f;
+  --accent: #3a3632;
+  --accent-foreground: var(--ivoire);
+  --heading: var(--ivoire);
+  --rubrique: var(--champagne);
+  --logo-accent: var(--champagne);
+  --fil: var(--charbon-fil);
+  --border: #4c4741;
+  --input: #8d8375;
+  --ring: var(--champagne);
+  --destructive: #f0917f;
+  --destructive-foreground: var(--charbon);
+  --success: #a9c49a;
+  --warning: #e3b262;
+  --info: #a3bdd6;
+  --chart-1: #9b4652;
+  --chart-2: #678fcd;
+  --chart-3: #8d5f0e;
+  --chart-4: #64b182;
+  --chart-5: #9b4b33;
+  --sidebar: #312e2b;
+  --sidebar-foreground: var(--ivoire);
+  --sidebar-primary: var(--ivoire);
+  --sidebar-primary-foreground: var(--charbon);
+  --sidebar-accent: #403c37;
+  --sidebar-accent-foreground: var(--ivoire);
+  --sidebar-border: #4c4741;
+  --sidebar-ring: var(--champagne);
+}
+
+/* Surface bordeaux — la couleur principale en aplat */
+[data-surface="bordeaux"] {
+  color-scheme: dark;
+  --background: var(--bordeaux);
+  --foreground: var(--ivoire);
+  --card: var(--bordeaux-fil);
+  --card-foreground: var(--ivoire);
+  --popover: var(--bordeaux-fil);
+  --popover-foreground: var(--ivoire);
+  --primary: var(--ivoire);
+  --primary-hover: #fbf7ef;
+  --primary-foreground: var(--bordeaux);
+  --secondary: var(--bordeaux-clair);
+  --secondary-foreground: var(--ivoire);
+  --muted: #5a2a33;
+  --muted-foreground: #cdbbae;
+  --accent: #5a2a33;
+  --accent-foreground: var(--ivoire);
+  --heading: var(--ivoire);
+  --rubrique: var(--champagne);
+  --logo-accent: var(--champagne);
+  --fil: var(--bordeaux-fil);
+  --border: #744650;
+  --input: #a98488;
+  --ring: var(--champagne);
+  --destructive: #ffab9b;
+  --destructive-foreground: var(--bordeaux);
+  --success: #b5cfa6;
+  --warning: #e9bd72;
+  --info: #b3cbe2;
+  --chart-1: #cc727c;
+  --chart-2: #4997c5;
+  --chart-3: #a97823;
+  --chart-4: #60b286;
+  --chart-5: #ba693d;
+  --sidebar: var(--bordeaux-fil);
+  --sidebar-foreground: var(--ivoire);
+  --sidebar-primary: var(--ivoire);
+  --sidebar-primary-foreground: var(--bordeaux);
+  --sidebar-accent: var(--bordeaux-clair);
+  --sidebar-accent-foreground: var(--ivoire);
+  --sidebar-border: #744650;
+  --sidebar-ring: var(--champagne);
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1212 1520" role="img" aria-label="KRÉYOL">
+  <title>KRÉYOL</title>
+  <desc>Couleur : champagne #C6A477</desc>
+  <rect id="fond" width="1212" height="1520" fill="#481D25"/>
+  <g id="logo" fill="#C6A477">
+    <g id="monogramme">
+      <path id="monogramme-petites-tailles" d="M402 260L494 260C494 650 606 805 952 1260L820 1260C514 805 402 650 402 260ZM260 260L352 260L352 1260L260 1260ZM632.01 712.14C616.06 677.72 602.54 643.56 591.25 608.73C650.9 510.36 726.37 399.22 820 260L952 260C807.47 450.06 703.77 587.77 632.01 712.14ZM402 1260C402 1077.33 426.57 946.21 484.14 811.67C501.29 843.74 520.3 876.72 541.25 911.27C507.96 1013.92 494 1122.31 494 1260Z"/>
+    </g>
+  </g>
+</svg>

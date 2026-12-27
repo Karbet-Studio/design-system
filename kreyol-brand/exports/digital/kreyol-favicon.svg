@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 1420" role="img" aria-label="KRÉYOL">
+  <title>KRÉYOL</title>
+  <desc>Couleur : ivoire #E9E0D1</desc>
+  <rect id="fond" width="1420" height="1420" fill="#481D25"/>
+  <g id="logo" fill="#E9E0D1">
+    <g id="monogramme">
+      <path id="monogramme-petites-tailles" d="M506 210L598 210C598 600 710 755 1056 1210L924 1210C618 755 506 600 506 210ZM364 210L456 210L456 1210L364 1210ZM736.01 662.14C720.06 627.72 706.54 593.56 695.25 558.73C754.9 460.36 830.37 349.22 924 210L1056 210C911.47 400.06 807.77 537.77 736.01 662.14ZM506 1210C506 1027.33 530.57 896.21 588.14 761.67C605.29 793.74 624.3 826.72 645.25 861.27C611.96 963.92 598 1072.31 598 1210Z"/>
+    </g>
+  </g>
+</svg>
